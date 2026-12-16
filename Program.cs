@@ -1,28 +1,13 @@
-
+//EMPLOYEE DATA
 string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
 decimal returnedValue = 6000m;
-decimal monthelyTarget = 120000m;
+decimal monthlyTarget = 120000m;
 
-
-
+//VALIDATION 
 bool isValid = true;
 string errorMessage = "";
-
-if (isValid)
-{
-    
-    decimal netSales = grossSales - returnedValue;
-
-    
-    Console.WriteLine(employeeName);
-    Console.WriteLine(netSales);
-}
-else
-{
-    Console.WriteLine(errorMessage);
-}
 
 if (basicSalary < 0)
 {
@@ -43,4 +28,23 @@ else if (returnedValue > grossSales)
 {
     isValid = false;
     errorMessage = "Error: Returned products value cannot exceed gross sales.";
+}
+else if (monthlyTarget <= 0)
+{
+    isValid = false;
+    errorMessage = "Error: Monthly target must be greater than zero.";
+}
+
+if (isValid)
+{
+   
+    decimal netSales = grossSales - returnedValue;
+
+   
+    Console.WriteLine(employeeName);
+    Console.WriteLine(netSales);
+}
+else
+{
+    Console.WriteLine(errorMessage);
 }
