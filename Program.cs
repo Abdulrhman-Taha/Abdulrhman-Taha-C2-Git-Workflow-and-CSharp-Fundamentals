@@ -82,8 +82,11 @@ if (isValid)
     decimal originalCommission = netSales * commissionRate / 100;
 
    
-    Console.WriteLine(employeeName);
-    Console.WriteLine(netSales);
+    Console.WriteLine("==================================================");
+    Console.WriteLine("SALES REPORT");
+    Console.WriteLine("==================================================");
+    Console.WriteLine($"Employee Name : {employeeName}");
+    Console.WriteLine($"Basic Salary : {basicSalary:N2} EGP");
 }
 else
 {
