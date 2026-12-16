@@ -1,5 +1,5 @@
 //EMPLOYEE DATA
-//EMPLOYEE DATA
+
 string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
@@ -65,7 +65,8 @@ else if (monthlyTarget <= 0)
 
 if (isValid)
 {
-   
+   //CALCULATIONS
+
     decimal netSales = grossSales - returnedValue;
     decimal targetAchievement = netSales / monthlyTarget * 100;
 
@@ -80,8 +81,18 @@ if (isValid)
         commissionRate = 0;
 
     decimal originalCommission = netSales * commissionRate / 100;
+    
 
-   
+    decimal returnRate = returnedValue / grossSales * 100;
+
+    decimal commissionDeduction = 0;
+    if (returnRate > 10)
+        commissionDeduction = originalCommission * 0.5m;
+    
+    decimal finalCommission = originalCommission - commissionDeduction;
+
+   //REPORT
+
     Console.WriteLine("==================================================");
     Console.WriteLine("SALES REPORT");
     Console.WriteLine("==================================================");
