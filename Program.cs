@@ -5,7 +5,8 @@ decimal grossSales = 210000m;
 decimal returnedValue = 6000m;
 decimal monthlyTarget = 120000m;
 
-//VALIDATION 
+
+
 bool isValid = true;
 string errorMessage = "";
 
@@ -37,10 +38,23 @@ else if (monthlyTarget <= 0)
 
 if (isValid)
 {
-   
+    
     decimal netSales = grossSales - returnedValue;
+    decimal targetAchievement = netSales / monthlyTarget * 100;
 
-   
+    decimal commissionRate;
+    if (targetAchievement >= 150)
+        commissionRate = 8;
+    else if (targetAchievement >= 100)
+        commissionRate = 5;
+    else if (targetAchievement >= 50)
+        commissionRate = 2;
+    else
+        commissionRate = 0;
+
+    decimal originalCommission = netSales * commissionRate / 100;
+
+    
     Console.WriteLine(employeeName);
     Console.WriteLine(netSales);
 }
