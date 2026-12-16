@@ -14,6 +14,7 @@ if (isValid)
 {
     
     decimal netSales = grossSales - returnedValue;
+    decimal targetAchievement = netSales / monthlyTarget * 100;
 
     
     Console.WriteLine(employeeName);
