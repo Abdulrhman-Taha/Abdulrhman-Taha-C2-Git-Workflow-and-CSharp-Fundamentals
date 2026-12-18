@@ -91,6 +91,11 @@ if (isValid)
     
     decimal finalCommission = originalCommission - commissionDeduction;
 
+    decimal performenceBonus = 0;
+    if (targetAchievement >= 150 && returnRate <= 5)
+    performenceBonus = 2000m ;
+    
+
    //REPORT
 
     Console.WriteLine("==================================================");
