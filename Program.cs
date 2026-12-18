@@ -83,8 +83,11 @@ if (isValid)
     decimal originalCommission = netSales * commissionRate / 100;
     
 
-    decimal returnRate = returnedValue / grossSales * 100;
+    decimal returnRate = 0;
+    if (grossSales > 0)
+        returnRate = returnedValue / grossSales * 100;
 
+        
     decimal commissionDeduction = 0;
     if (returnRate > 10)
         commissionDeduction = originalCommission * 0.5m;
