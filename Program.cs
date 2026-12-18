@@ -94,7 +94,7 @@ if (isValid)
     decimal performenceBonus = 0;
     if (targetAchievement >= 150 && returnRate <= 5)
     performenceBonus = 2000m ;
-    
+
 
    //REPORT
 
@@ -115,6 +115,8 @@ if (isValid)
     Console.WriteLine($"Original Commission : {originalCommission:N2} EGP");
     Console.WriteLine($"Commission Deduction : {commissionDeduction:N2} EGP");
     Console.WriteLine($"Final Commission : {finalCommission:N2} EGP");
+
+    Console.WriteLine($"Performance Bonus : {performanceBonus:N2} EGP");
 }
 else
 {
